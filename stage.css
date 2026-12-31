@@ -558,3 +558,43 @@ dialog:has(.machines7){width:min(934px,95vw)}
  #stage .folioPiece{isolation:isolate}
  #stage .zoomBox10{touch-action:pan-x pan-y pinch-zoom}
 }
+
+.paperMap10 {border-radius:8px;box-shadow:0 8px 20px #192e3e20}
+.paperMap10 .pin10{filter:drop-shadow(0 2px 2px #0f233544)}
+@media(prefers-reduced-motion:no-preference){.at10path{animation:paperWest10 1.5s linear 2}}
+@keyframes paperWest10{to{stroke-dashoffset:-36}}
+.qr10{position:absolute;z-index:2;top:38px;left:42px;width:210px;background:#081f2c;border:1px solid #efcc84;padding:6px 6px 12px;box-shadow:0 9px 22px #0004;border-radius:9px}
+.qr10 a{display:block;text-decoration:none;color:#fff9df;text-align:center;font:600 17px/1.25 var(--body)}
+#stage .qr10 img{display:block;width:100%;height:auto;aspect-ratio:1;margin-bottom:10px;border-radius:3px}
+.qr10 span{display:block}
+.qr10 span+span{color:#edc489;margin-top:3px}
+#stage .qr10 .lens10{bottom:-11px;right:-26px}
+@media(max-aspect-ratio:1/1) and (max-width:880px){
+ body:not(.host,.viewer) #stage .qr10{position:relative;order:3;top:auto;left:auto;align-self:center;width:155px;padding:4px 4px 7px}
+ .qr10 a{font-size:13px}
+}
+
+.contents10 .tocFrame{position:absolute;inset:110px 66px 109px}
+.tocFrame h2{display:flex;margin:0 0 19px;justify-content:center;align-items:baseline;flex-wrap:wrap;font:600 63px/1.05 var(--disp);color:#172e4a}
+.tocFrame h2 span+span{font:italic 550 43px var(--disp);color:#963f23}
+.tocFrame h2 span+span:before{content:"✦";font:25px Georgia;margin:0 23px;color:#b88d44;vertical-align:6px}
+.tocItems{display:grid;grid-template-rows:repeat(5,97px);grid-auto-flow:column;grid-template-columns:1fr 1fr;column-gap:62px}
+.tocItems a{display:flex;align-items:center;gap:18px;border-bottom:1px solid #ab894c77;color:#193350;text-decoration:none;min-width:0;padding:0 7px}
+.tocItems a:hover,.tocItems a:focus-visible{background:#f4e6c7;outline:2px solid #9f733a}
+.tocItems b{display:grid;place-items:center;flex:none;width:57px;height:57px;border:1px solid #aa905f;color:#6c5639;background:#fffaec;font:600 28px/1 var(--disp)}
+.tocItems a:first-child b,.tocItems a:hover b{background:#983f25;border-color:#983f25;color:white}
+.tocItems span{display:block;font:650 29px/1.08 var(--disp)}
+.tocItems span+span{font:italic 550 24px/1.07 var(--disp);color:#963c20;margin-top:4px}
+.tocItems small{margin-left:auto;white-space:nowrap;font:600 18px var(--body);color:#19615a}
+@media(max-aspect-ratio:1/1) and (max-width:880px){
+ body:not(.host,.viewer) .contents10 .tocFrame{position:static;order:2}
+ body:not(.host,.viewer) .tocFrame h2{font-size:36px;justify-content:start;margin-bottom:10px}
+ body:not(.host,.viewer) .tocFrame h2 span+span{font-size:26px}
+ body:not(.host,.viewer) .tocFrame h2 span+span:before{font-size:16px;margin:0 8px}
+ body:not(.host,.viewer) .tocItems{display:flex;flex-direction:column}
+ body:not(.host,.viewer) .tocItems a{gap:10px;padding:10px 0}
+ body:not(.host,.viewer) .tocItems b{width:37px;height:37px;font-size:20px}
+ body:not(.host,.viewer) .tocItems span{font-size:21px}
+ body:not(.host,.viewer) .tocItems span+span{font-size:18px}
+ body:not(.host,.viewer) .tocItems small{font-size:13px}
+}

@@ -11,7 +11,8 @@ window.DECK = {
    },
    "start": 0,
    "count": 11,
-   "art": "v6-konya"
+   "art": "v6-konya",
+   "minutes": 11
   },
   {
    "roman": "II",
@@ -23,8 +24,9 @@ window.DECK = {
     "fr": "Les lieux du savoir"
    },
    "start": 11,
-   "count": 9,
-   "art": "v3-halaqa"
+   "count": 10,
+   "art": "v3-halaqa",
+   "minutes": 12
   },
   {
    "roman": "III",
@@ -35,9 +37,10 @@ window.DECK = {
     "de": "Den Himmel lesen",
     "fr": "Lire le ciel"
    },
-   "start": 20,
+   "start": 21,
    "count": 11,
-   "art": "night"
+   "art": "night",
+   "minutes": 14
   },
   {
    "roman": "IV",
@@ -48,9 +51,10 @@ window.DECK = {
     "de": "Rechnen und Gerechtigkeit",
     "fr": "Calcul et justice"
    },
-   "start": 31,
+   "start": 32,
    "count": 8,
-   "art": "v3-field"
+   "art": "v3-field",
+   "minutes": 13
   },
   {
    "roman": "V",
@@ -61,9 +65,10 @@ window.DECK = {
     "de": "Reisen und Zeugnisse",
     "fr": "Voyageurs et témoins"
    },
-   "start": 39,
+   "start": 40,
    "count": 6,
-   "art": "v3-ports"
+   "art": "v3-ports",
+   "minutes": 10
   },
   {
    "roman": "VI",
@@ -74,9 +79,10 @@ window.DECK = {
     "de": "Beobachten und prüfen",
     "fr": "Observer et expérimenter"
    },
-   "start": 45,
-   "count": 11,
-   "art": "v3-beam"
+   "start": 46,
+   "count": 13,
+   "art": "v3-beam",
+   "minutes": 14
   },
   {
    "roman": "VII",
@@ -87,9 +93,10 @@ window.DECK = {
     "de": "Verantwortung für Kranke",
     "fr": "Le devoir de soigner"
    },
-   "start": 56,
+   "start": 59,
    "count": 11,
-   "art": "v3-maristan"
+   "art": "v3-maristan",
+   "minutes": 13
   },
   {
    "roman": "VIII",
@@ -100,9 +107,10 @@ window.DECK = {
     "de": "Musik und Tischkultur",
     "fr": "La musique et la table"
    },
-   "start": 67,
+   "start": 70,
    "count": 8,
-   "art": "v3-oud"
+   "art": "v3-oud",
+   "minutes": 9
   },
   {
    "roman": "IX",
@@ -113,22 +121,24 @@ window.DECK = {
     "de": "Das Maß der Linie",
     "fr": "La mesure du trait"
    },
-   "start": 75,
+   "start": 78,
    "count": 7,
-   "art": "hat-kalem"
+   "art": "hat-kalem",
+   "minutes": 11
   },
   {
    "roman": "X",
    "title": {
-    "tr": "Bize kalan emanet",
-    "en": "What we carry forward",
-    "es": "Lo que dejamos en otras manos",
-    "de": "Was wir weitergeben",
-    "fr": "Ce que nous transmettons"
+    "tr": "Bilim ve kültürün kelimeleri",
+    "en": "Words of science and culture",
+    "es": "Palabras de ciencia y cultura",
+    "de": "Wörter aus Wissenschaft und Kultur",
+    "fr": "Les mots des sciences et de la culture"
    },
-   "start": 82,
-   "count": 7,
-   "art": "v6-giving"
+   "start": 85,
+   "count": 11,
+   "art": "v3-libraryday",
+   "minutes": 13
   }
  ],
  "slides": [
@@ -174,16 +184,17 @@ window.DECK = {
    "ch": 0,
    "pics": [
     "v6-konya.webp",
-    "v3-konya2.webp"
+    "v3-konya2.webp",
+    "v6-konya.webp"
    ],
    "image": "v6-konya.webp",
    "rows": [
     {
-     "en": "Diyanet brings together people from around the world who have embraced Islam.",
-     "es": "Diyanet reúne a personas de todo el mundo que han abrazado el islam.",
-     "tr": "Diyanet, dünyanın dört bir yanından İslam’ı seçenleri Konya’da buluşturuyor.",
-     "de": "Diyanet bringt Menschen aus aller Welt zusammen, die den Islam angenommen haben.",
-     "fr": "Diyanet réunit des personnes du monde entier qui ont embrassé l’islam.",
+     "en": "Feel the Islamic Spirit brings Muslims from different countries together in Konya for lectures, art workshops, visits and worship.",
+     "es": "Feel the Islamic Spirit reúne en Konya a musulmanes de distintos países en torno a clases, talleres de arte, visitas y actos de culto.",
+     "tr": "Feel the Islamic Spirit, farklı ülkelerden Müslümanları Konya’da buluşturuyor. Dersler, sanat atölyeleri, ziyaretler ve ibadet programın dört parçası.",
+     "de": "Feel the Islamic Spirit bringt Muslime aus verschiedenen Ländern in Konya zusammen. Das Programm umfasst Vorträge, Kunstworkshops, Besuche und Gebet.",
+     "fr": "Feel the Islamic Spirit réunit à Konya des musulmans de différents pays autour de cours, d’ateliers d’art, de visites et de moments de prière.",
      "sound": "bird",
      "paper": true
     },
@@ -194,6 +205,22 @@ window.DECK = {
      "de": "In Konya, der Stadt des Dichters Rumi, begegnen sich spirituelle Besinnung und die Beschäftigung mit Literatur.",
      "fr": "Konya, ville du poète Rumi, invite à conjuguer réflexion spirituelle et étude de la littérature.",
      "paper": true
+    },
+    {
+     "tr": "Bilim, edebiyat ve sanat",
+     "en": "Science, literature and art",
+     "es": "Ciencia, literatura y arte",
+     "de": "Wissenschaft, Literatur und Kunst",
+     "fr": "Sciences, littérature et arts",
+     "paper": true,
+     "toc": true,
+     "heading": {
+      "tr": "İçindekiler",
+      "en": "Contents",
+      "es": "Índice",
+      "de": "Inhalt",
+      "fr": "Sommaire"
+     }
     }
    ],
    "more": {
@@ -791,6 +818,80 @@ window.DECK = {
    }
   },
   {
+   "id": 1114,
+   "title": {
+    "tr": "Kâğıdın yolculuğu",
+    "en": "The journey of paper",
+    "es": "El viaje del papel",
+    "de": "Die Reise des Papiers",
+    "fr": "Le voyage du papier"
+   },
+   "ch": 1,
+   "pics": [
+    "v3-ports.webp",
+    "v3-ports.webp",
+    "v3-ports.webp",
+    "v3-ports.webp",
+    "v3-ports.webp"
+   ],
+   "image": "v3-ports.webp",
+   "rows": [
+    {
+     "tr": "Çin’de Cai Lun, 105’te kâğıt yapımını saraya anlattı. Batıya doğru iki ipucu buluyoruz. Dunhuang’da mektuplar, Dandan Öylük’te bir yazı parçası.",
+     "en": "In China, Cai Lun reported on papermaking at court in 105. Two clues lie to the west. Letters survive from Dunhuang and a written fragment from Dandan Oilik.",
+     "es": "En China, Cai Lun explicó en la corte cómo hacer papel en el año 105. Hacia el oeste se hallaron cartas en Dunhuang y un fragmento escrito en Dandan Oilik.",
+     "de": "In China berichtete Cai Lun im Jahr 105 am Hof über die Papierherstellung. Weiter westlich fand man Briefe in Dunhuang und ein Schriftstück in Dandan Oilik.",
+     "fr": "En Chine, Cai Lun présente la fabrication du papier à la cour en 105. Plus à l’ouest, on a retrouvé des lettres à Dunhuang et un fragment écrit à Dandan Oilik.",
+     "figure": "atlas10",
+     "step": 0,
+     "source": "credits.html#paper10"
+    },
+    {
+     "tr": "Bağdat’taki bir atölye 794–795’e tarihlenir. Semerkant kâğıdı uzak pazarlara gidiyordu. Kahire’de esnaf, sattığı malı kâğıda sarıyordu.",
+     "en": "Tradition dates a Baghdad workshop to 794–795. Samarkand exported paper to distant markets. In Cairo, shopkeepers wrapped goods in it.",
+     "es": "La tradición sitúa un taller en Bagdad en 794–795. Samarcanda exportaba papel a mercados lejanos. En El Cairo se usaba para envolver mercancías.",
+     "de": "Eine Werkstatt in Bagdad wird auf 794–795 datiert. Samarkand lieferte Papier in ferne Länder. In Kairo wickelten Händler ihre Waren darin ein.",
+     "fr": "La tradition situe un atelier à Bagdad en 794–795. Samarcande exportait du papier au loin. Au Caire, les marchands y enveloppaient leurs produits.",
+     "figure": "atlas10",
+     "step": 1,
+     "source": "credits.html#paper10"
+    },
+    {
+     "tr": "İdrisî, 1154’te Şâtıbe kâğıdının doğuya ve batıya satıldığını yazdı. Akdeniz’in iki yakasında Fes ve Fabriano da üretim merkezleriydi.",
+     "en": "In 1154, al-Idrisi wrote that Xàtiva sold paper east and west. Fez and Fabriano also made paper on opposite shores of the Mediterranean.",
+     "es": "En 1154, al-Idrisi escribió que Xàtiva exportaba papel a Oriente y Occidente. Fez y Fabriano también lo fabricaban a ambos lados del Mediterráneo.",
+     "de": "1154 beschrieb al-Idrisi den Papierexport aus Xàtiva nach Osten und Westen. Auch Fès und Fabriano stellten auf beiden Seiten des Mittelmeers Papier her.",
+     "fr": "En 1154, al-Idrîsî décrit les exportations de papier de Xàtiva vers l’est et l’ouest. Fès et Fabriano en fabriquent aussi sur les deux rives de la Méditerranée.",
+     "figure": "atlas10",
+     "step": 2,
+     "source": "credits.html#paper10"
+    },
+    {
+     "tr": "1390’da Ulman Stromer, İtalya’dan gelen ustalarla Nürnberg’de bir kâğıt değirmeni kurdu. Mainz’da Gutenberg, 1455 dolaylarında Kitâb-ı Mukaddes’in çoğu nüshasını kâğıda bastı.",
+     "en": "In 1390, Ulman Stromer set up a paper mill in Nuremberg with Italian craftsmen. Around 1455, Gutenberg printed most copies of his Bible on paper in Mainz.",
+     "es": "En 1390, Ulman Stromer instaló un molino de papel en Núremberg con artesanos italianos. Hacia 1455, Gutenberg imprimió en papel la mayoría de sus biblias en Maguncia.",
+     "de": "1390 richtete Ulman Stromer mit italienischen Handwerkern eine Papiermühle in Nürnberg ein. Um 1455 druckte Gutenberg in Mainz die meisten Exemplare seiner Bibel auf Papier.",
+     "fr": "En 1390, Ulman Stromer installe un moulin à papier à Nuremberg avec des artisans italiens. Vers 1455, Gutenberg imprime à Mayence la plupart de ses bibles sur papier.",
+     "figure": "atlas10",
+     "step": 3,
+     "source": "credits.html#paper10"
+    },
+    {
+     "tr": "İngiltere’de King’s Lynn’in şehir kayıtları 1300 dolaylarında kâğıda yazıldı. Caxton 1476’da Westminster’da matbaa kurdu. Hertford yakınlarındaki bir değirmenden 1495 dolaylarında söz edilir.",
+     "en": "In England, King’s Lynn kept records on paper around 1300. Caxton set up a press in Westminster in 1476. A mill near Hertford is mentioned around 1495.",
+     "es": "En Inglaterra, King’s Lynn ya llevaba registros en papel hacia 1300. Caxton instaló una imprenta en Westminster en 1476. Hacia 1495 se menciona un molino cerca de Hertford.",
+     "de": "In England führte King’s Lynn um 1300 ein Register auf Papier. Caxton gründete 1476 eine Druckerei in Westminster. Um 1495 wird eine Papiermühle bei Hertford erwähnt.",
+     "fr": "En Angleterre, King’s Lynn tient un registre sur papier vers 1300. Caxton installe une presse à Westminster en 1476. Un moulin près de Hertford est mentionné vers 1495.",
+     "figure": "atlas10",
+     "step": 4,
+     "source": "credits.html#paper10"
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
    "id": 26,
    "title": {
     "en": "The secret in the paper",
@@ -807,11 +908,11 @@ window.DECK = {
    "image": "v3-paperpress.webp",
    "rows": [
     {
-     "en": "From Samarkand, the route runs through Baghdad, Cairo and Fez to Spain.",
-     "es": "Desde Samarcanda, la ruta pasa por Bagdad, El Cairo y Fez hasta llegar a España.",
-     "tr": "Semerkant’tan çıkan yol Bağdat, Kahire ve Fas şehri üzerinden İspanya’ya uzanıyor.",
-     "de": "Von Samarkand führt der Weg über Bagdad, Kairo und Fès bis nach Spanien.",
-     "fr": "De Samarcande, la route passe par Bagdad, Le Caire et Fès avant de rejoindre l’Espagne.",
+     "en": "How could a papermaker sign a sheet without using ink?",
+     "es": "¿Cómo podía un fabricante de papel firmar una hoja sin tinta?",
+     "tr": "Bir kâğıt ustası, yaptığı yaprağa imzasını mürekkep kullanmadan nasıl bırakır?",
+     "de": "Wie konnte ein Papiermacher einen Bogen ganz ohne Tinte signieren?",
+     "fr": "Comment un papetier pouvait-il signer une feuille sans encre ?",
      "sound": "study"
     },
     {
@@ -829,7 +930,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1115,
+   "id": 1116,
    "title": {
     "tr": "Verrâkın dükkânı",
     "en": "The bookseller’s shop",
@@ -905,7 +1006,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1117,
+   "id": 1118,
    "title": {
     "tr": "Huneyn’in ikinci okuması",
     "en": "Hunayn reads again",
@@ -969,11 +1070,11 @@ window.DECK = {
    "image": "observant.webp",
    "rows": [
     {
-     "en": "For many Muslim scholars, nature and revelation pointed to the same Creator.",
-     "es": "Para muchos sabios musulmanes, la naturaleza y la revelación remitían al mismo Creador.",
-     "tr": "Pek çok Müslüman âlim için tabiat ve vahiy aynı Yaratıcı’ya işaret ediyordu.",
-     "de": "Für viele muslimische Gelehrte verwiesen Natur und Offenbarung auf denselben Schöpfer.",
-     "fr": "Pour de nombreux savants musulmans, la nature et la révélation désignaient le même Créateur."
+     "en": "For the Muslim scholar, nature and revelation pointed to the same Creator.",
+     "es": "Para el sabio musulmán, la naturaleza y la revelación remitían al mismo Creador.",
+     "tr": "Müslüman âlim için tabiat ve vahiy aynı Yaratıcı’ya işaret ediyordu.",
+     "de": "Für den muslimischen Gelehrten verwiesen Natur und Offenbarung auf denselben Schöpfer.",
+     "fr": "Pour le savant musulman, la nature et la révélation renvoyaient au même Créateur."
     },
     {
      "ref": "Ṣaḥīḥ al-Jāmiʿ · 3913",
@@ -992,7 +1093,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1119,
+   "id": 1120,
    "title": {
     "tr": "Yedi yüzyıl, on iki isim",
     "en": "Seven centuries, twelve lives",
@@ -1031,11 +1132,11 @@ window.DECK = {
      "step": 1
     },
     {
-     "tr": "Tûsî ve Uluğ Bey göğü inceledi. İbn Battûta şehirleri anlattı. İbn Haldûn, geçmişten gelen haberlerin doğruluğunu nasıl sınayabileceğimizi sordu.",
-     "en": "Al-Tusi and Ulugh Beg studied the sky. Ibn Battuta described cities. Ibn Khaldun asked how we could test accounts of the past.",
-     "es": "Al-Tusi y Ulugh Beg estudiaron el cielo. Ibn Battuta describió ciudades. Ibn Jaldún preguntó cómo comprobar los relatos del pasado.",
-     "de": "At-Tusi und Ulug Beg studierten den Himmel. Ibn Battuta beschrieb Städte. Ibn Chaldun fragte, wie man Berichte über die Vergangenheit prüfen kann.",
-     "fr": "Al-Tusi et Ulugh Beg ont étudié le ciel. Ibn Battuta a décrit des villes. Ibn Khaldun a interrogé la fiabilité des récits historiques.",
+     "tr": "Tûsî ve Uluğ Bey göğü inceledi. İbn Battûta şehirleri anlattı. İbn Haldun ise şehirlerde insanları bir arada tutan bağları araştırdı.",
+     "en": "Al-Tusi and Ulugh Beg studied the sky. Ibn Battuta described cities. Ibn Khaldun studied the bonds that held their people together.",
+     "es": "Al-Tusi y Ulugh Beg estudiaron el cielo. Ibn Battuta describió ciudades. Ibn Jaldún investigó los lazos que unían a sus habitantes.",
+     "de": "At-Tusi und Ulugh Beg erforschten den Himmel. Ibn Battuta beschrieb Städte. Ibn Chaldun untersuchte, was ihre Bewohner zusammenhielt.",
+     "fr": "Al-Tûsî et Ulugh Beg étudiaient le ciel. Ibn Battûta décrivait les villes. Ibn Khaldoun étudiait les liens entre leurs habitants.",
      "source": "https://islamansiklopedisi.org.tr/ibn-battuta",
      "figure": "base",
      "study": "timeline",
@@ -1047,7 +1148,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1120,
+   "id": 1121,
    "title": {
     "tr": "Göğü okumak",
     "en": "Reading the sky",
@@ -1077,7 +1178,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1121,
+   "id": 1122,
    "title": {
     "tr": "Hamza Yusuf’un hatırası",
     "en": "Hamza Yusuf remembers",
@@ -1113,7 +1214,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1122,
+   "id": 1123,
    "title": {
     "tr": "Bir bağı fark etmek",
     "en": "Seeing a connection",
@@ -1281,7 +1382,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1124,
+   "id": 1125,
    "title": {
     "tr": "Saat ve vakit",
     "en": "The clock and the moment",
@@ -1430,7 +1531,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1128,
+   "id": 1129,
    "title": {
     "tr": "Bîrûnî’nin ufku",
     "en": "Al-Biruni’s horizon",
@@ -1516,7 +1617,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1130,
+   "id": 1131,
    "title": {
     "tr": "Bağdat’tan Merâga’ya",
     "en": "From Baghdad to Maragha",
@@ -1562,7 +1663,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1131,
+   "id": 1132,
    "title": {
     "tr": "Hesap ve adalet",
     "en": "Numbers and fairness",
@@ -1700,7 +1801,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1134,
+   "id": 1135,
    "title": {
     "en": "Arithmetic on paper",
     "es": "Calcular en papel",
@@ -1837,7 +1938,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1136,
+   "id": 1137,
    "title": {
     "en": "An Equation on the Scales",
     "es": "Una ecuación en la balanza",
@@ -1913,7 +2014,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1137,
+   "id": 1138,
    "title": {
     "tr": "Hayyam’ın iki eğrisi",
     "en": "Khayyam’s two curves",
@@ -2008,7 +2109,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1139,
+   "id": 1140,
    "title": {
     "tr": "Yol ve tanıklık",
     "en": "Travellers and witnesses",
@@ -2037,7 +2138,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1140,
+   "id": 1141,
    "title": {
     "tr": "İdrisî’nin haritasında kuzey nerede?",
     "en": "Where is north on al-Idrisi’s map?",
@@ -2142,7 +2243,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1142,
+   "id": 1143,
    "title": {
     "tr": "İbn Cübeyr’in fırtınası",
     "en": "A storm aboard Ibn Jubayr’s ship",
@@ -2210,7 +2311,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1143,
+   "id": 1144,
    "title": {
     "tr": "İbn Battûta’yı Konya’da kim karşıladı?",
     "en": "Who welcomed Ibn Battuta to Konya?",
@@ -2277,49 +2378,64 @@ window.DECK = {
    }
   },
   {
-   "id": 1144,
+   "id": 1145,
    "title": {
-    "tr": "İbn Haldun’un sayı sınavı",
-    "en": "Ibn Khaldun puts a number to the test",
-    "es": "Ibn Jaldún pone a prueba una cifra",
-    "de": "Ibn Chaldun prüft eine Zahl",
-    "fr": "Ibn Khaldoun vérifie un chiffre"
+    "tr": "İbn Haldun ve toplum",
+    "en": "Ibn Khaldun and society",
+    "es": "Ibn Jaldún y la sociedad",
+    "de": "Ibn Chaldun und die Gesellschaft",
+    "fr": "Ibn Khaldoun et la société"
    },
    "ch": 4,
    "pics": [
-    "v3-desert.webp",
+    "caravan.webp",
     "caravan.webp",
     "caravan.webp"
    ],
-   "image": "v3-desert.webp",
+   "image": "caravan.webp",
    "rows": [
     {
-     "tr": "Bazı tarihçiler çölde 600 bin kişilik bir ordudan söz ediyordu. İbn Haldun bu insanların nereye sığacağını sorguladı.",
-     "en": "Some chroniclers described an army of 600,000 in the desert. Ibn Khaldun wondered where so many people could fit.",
-     "es": "Algunos cronistas hablaban de 600 000 soldados en el desierto. Ibn Jaldún se preguntó dónde cabría tanta gente.",
-     "de": "Einige Chronisten berichteten von 600.000 Soldaten in der Wüste. Ibn Chaldun fragte sich, wo so viele Menschen Platz fänden.",
-     "fr": "Des chroniqueurs évoquaient une armée de 600 000 hommes dans le désert. Ibn Khaldoun se demanda où ils auraient trouvé place.",
-     "source": "https://muslimphilosophy.com/ik/Muqaddimah/IntroMaterial/Introduction.htm"
+     "tr": "İnsanlar nasıl bir toplum kurar? İbn Haldun, Mukaddime’de geçim yollarını, iktidarı ve şehir hayatını birlikte inceledi. Bu araştırmaya “umran ilmi” adını verdi.",
+     "en": "How do people form a society? In the Muqaddimah, Ibn Khaldun studied livelihoods, power and city life together. He called this inquiry the science of ʿumrān.",
+     "es": "¿Cómo se forma una sociedad? En la Muqaddima, Ibn Jaldún estudió el sustento, el poder y la vida urbana. Llamó a esta investigación la ciencia del ʿumrān.",
+     "de": "Wie entsteht Gesellschaft? In der Muqaddima untersuchte Ibn Chaldun Erwerb, Macht und Stadtleben. Er nannte dies die Wissenschaft vom ʿUmrān.",
+     "fr": "Comment se forme une société ? Dans la Muqaddima, Ibn Khaldoun étudie les métiers, le pouvoir et la vie urbaine. Il nomme cette recherche la science de l’ʿumrān.",
+     "paper": true,
+     "source": "https://islamansiklopedisi.org.tr/ibn-haldun"
     },
     {
-     "tr": "Bir düşünce deneyi yapalım. Her sıraya 100 kişi yerleştirirsek 600 bin kişi kaç sıra oluşturur?",
-     "en": "Let’s try a thought experiment. If 100 people stand in each row, how many rows will 600,000 people fill?",
-     "es": "Hagamos un experimento mental. Si ponemos a 100 personas por fila, ¿cuántas filas ocuparán 600 000 personas?",
-     "de": "Ein Gedankenexperiment. In jeder Reihe stehen 100 Menschen. Wie viele Reihen brauchen wir für 600.000 Menschen?",
-     "fr": "Faisons une expérience de pensée. À raison de 100 personnes par rang, combien de rangs faut-il pour 600 000 personnes ?",
-     "source": "https://muslimphilosophy.com/ik/Muqaddimah/IntroMaterial/Introduction.htm",
-     "figure": "science",
-     "study": "army"
+     "tr": "Sofranızdaki tek bir somuna kaç kişinin emeği girdi? İş bölümü, hiç tanışmadığımız insanlara nasıl bağlı olduğumuzu gösterir.",
+     "en": "How many people helped make the loaf on your table? The division of labour shows how much we depend on people we have never met.",
+     "es": "¿Cuántas personas hicieron posible el pan de tu mesa? La división del trabajo muestra cuánto dependemos de personas que ni conocemos.",
+     "de": "Wie viele Menschen haben an diesem Brot mitgewirkt? Arbeitsteilung zeigt, wie sehr wir auf Menschen angewiesen sind, die wir nie getroffen haben.",
+     "fr": "Combien de personnes ont contribué à ce pain ? La division du travail révèle notre dépendance envers des gens que nous n’avons jamais rencontrés.",
+     "heading": {
+      "tr": "Bir somunda iş bölümü",
+      "en": "Many hands, one loaf",
+      "es": "El trabajo detrás del pan",
+      "de": "Arbeitsteilung am Beispiel Brot",
+      "fr": "Le travail derrière le pain"
+     },
+     "figure": "umran",
+     "step": 1,
+     "source": "https://traditionalhikma.com/wp-content/uploads/2015/08/The-Muqaddimah-by-Ibn-Khaldun-Translated-by-Franz-Rosenthal.pdf#page=87"
     },
     {
-     "tr": "Sıra başına bir metre ayırırsak 6 bin sıra 6 kilometreye uzanır. Sizce bu insanlar suyu nereden bulurdu?",
-     "en": "At one metre per row, 6,000 rows stretch for 6 kilometres. Where would everyone find water?",
-     "es": "Con un metro por fila, 6 000 filas se extienden a lo largo de 6 kilómetros. ¿Dónde encontrarían agua?",
-     "de": "Bei einem Meter pro Reihe sind 6.000 Reihen sechs Kilometer lang. Woher käme das Wasser für alle?",
-     "fr": "Avec un mètre par rang, 6 000 rangs s’étirent sur 6 kilomètres. Où trouver de l’eau pour tous ?",
-     "source": "https://muslimphilosophy.com/ik/Muqaddimah/IntroMaterial/Introduction.htm",
-     "figure": "science",
-     "study": "armyAnswer"
+     "tr": "Asabiyet, bir topluluğun birbirini korumasını ve birlikte harekete geçmesini sağlayan bağdır. Mahallenin çeşmesi bozulsa ilk kim adım atar?",
+     "en": "ʿAsabiyya is the bond that moves a group to protect its members and act together. If the local fountain breaks, who takes the first step?",
+     "es": "La asabiyya es el vínculo que lleva a un grupo a protegerse y actuar unido. Si se estropea la fuente del barrio, ¿quién da el primer paso?",
+     "de": "ʿAsabiyya ist der Zusammenhalt, der eine Gruppe zum Schutz ihrer Mitglieder und zum Handeln bewegt. Wer ergreift die Initiative, wenn der Brunnen ausfällt?",
+     "fr": "La ʿasabiyya est le lien qui pousse un groupe à protéger les siens et à agir ensemble. Si la fontaine du quartier tombe en panne, qui fait le premier pas ?",
+     "heading": {
+      "tr": "Asabiyet ve dayanışma",
+      "en": "ʿAsabiyya and solidarity",
+      "es": "Asabiyya y solidaridad",
+      "de": "ʿAsabiyya und Solidarität",
+      "fr": "ʿAsabiyya et solidarité"
+     },
+     "figure": "umran",
+     "step": 2,
+     "source": "https://islamansiklopedisi.org.tr/asabiyet"
     }
    ],
    "more": {
@@ -2327,7 +2443,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1145,
+   "id": 1146,
    "title": {
     "tr": "Gözlem ve deney",
     "en": "Observation and experiment",
@@ -2342,11 +2458,11 @@ window.DECK = {
    "image": "v3-beam.webp",
    "rows": [
     {
-     "tr": "Bir seyyahın anlattığını sorguladık. Kendi gözümüzle gördüğümüzü nasıl sınarız?",
-     "en": "We questioned a traveller’s account. How do we test what we see with our own eyes?",
-     "es": "Examinamos el relato de un viajero. ¿Cómo comprobamos lo que ven nuestros ojos?",
-     "de": "Wir haben einen Reisebericht geprüft. Wie prüfen wir, was wir mit eigenen Augen sehen?",
-     "fr": "Nous avons interrogé un récit de voyage. Comment vérifier ce que voient nos propres yeux ?",
+     "tr": "Bir mahallede dayanışmayı davranışlardan anladık. Işığın hangi yoldan geldiğini nasıl anlarız?",
+     "en": "We recognised solidarity through people’s actions. How can we trace the path of light?",
+     "es": "Vimos la solidaridad en las acciones de la gente. ¿Cómo podemos seguir la trayectoria de la luz?",
+     "de": "Am Handeln der Menschen erkannten wir Zusammenhalt. Wie erkennen wir den Weg des Lichts?",
+     "fr": "Nous avons reconnu la solidarité dans les gestes du quartier. Comment suivre le trajet de la lumière ?",
      "paper": true,
      "gate": true
     }
@@ -2610,7 +2726,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1153,
+   "id": 1154,
    "title": {
     "tr": "Câbir’e atfedilen eserler",
     "en": "Works attributed to Jabir",
@@ -2681,7 +2797,55 @@ window.DECK = {
      "tr": "Ateşe değen pamuğun yandığını görmek, yanmanın zorunlu olduğunu ispatlar mı? Gazzâlî bu soruyu tartışmaya açtı.",
      "de": "Al-Ghazali fragte, ob die Beobachtung, dass Baumwolle im Feuer brennt, schon beweist, dass sie brennen muss.",
      "fr": "Voir le coton brûler au contact du feu suffit-il à prouver que cette combustion est inévitable, demande Al-Ghazali ?",
-     "sound": "fire"
+     "sound": "fire",
+     "source": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
+   "id": 1156,
+   "title": {
+    "tr": "Gazzâlî’nin Tehâfütü’l-Felâsife’si",
+    "en": "Al-Ghazali’s Incoherence of the Philosophers",
+    "es": "La incoherencia de los filósofos de Al-Ghazali",
+    "de": "Al-Ghazalis Inkohärenz der Philosophen",
+    "fr": "L’Incohérence des philosophes d’Al-Ghazali"
+   },
+   "ch": 5,
+   "pics": [
+    "books.webp",
+    "v3-cotton.webp"
+   ],
+   "image": "books.webp",
+   "rows": [
+    {
+     "tr": "Gazzâlî yirmi meselede filozofların delillerini sınar. Âlemin başlangıcı, Allah’ın bilgisi ve bedenlerin dirilişi bunlar arasındadır.",
+     "en": "Al-Ghazali tests the philosophers’ proofs on twenty questions, including the beginning of the world, God’s knowledge and bodily resurrection.",
+     "es": "Al-Ghazali examina veinte cuestiones, entre ellas el origen del mundo, el conocimiento de Dios y la resurrección de los cuerpos.",
+     "de": "Al-Ghazali prüft die Beweise der Philosophen in zwanzig Fragen, darunter der Anfang der Welt, Gottes Wissen und die leibliche Auferstehung.",
+     "fr": "Al-Ghazali examine les arguments des philosophes sur vingt questions, dont le commencement du monde, le savoir divin et la résurrection des corps.",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "paper": true
+    },
+    {
+     "tr": "Aynı şartlarda pamuğun yine yanmasını bekleriz. Gazzâlî’ye göre bu düzen, Allah’ın başka türlü yaratmasını imkânsız saymaya yetmez.",
+     "en": "We expect cotton to burn again under the same conditions. For al-Ghazali, this regularity leaves God free to bring about a different outcome.",
+     "es": "Esperamos que el algodón vuelva a arder en las mismas condiciones. Para Al-Ghazali, esa regularidad permite que Dios produzca otro resultado.",
+     "de": "Unter gleichen Bedingungen erwarten wir, dass die Baumwolle wieder brennt. Für Al-Ghazali kann Gott dennoch einen anderen Ausgang bewirken.",
+     "fr": "Dans les mêmes conditions, nous nous attendons à voir le coton brûler. Pour Al-Ghazali, Dieu peut toujours produire un autre effet.",
+     "source": "https://plato.stanford.edu/entries/arabic-islamic-causation/",
+     "heading": {
+      "tr": "Gözlem neyi kanıtlar?",
+      "en": "What can observation prove?",
+      "es": "¿Qué demuestra la observación?",
+      "de": "Was beweist Beobachtung?",
+      "fr": "Que prouve l’observation ?"
+     },
+     "figure": "reason",
+     "step": 0
     }
    ],
    "more": {
@@ -2691,61 +2855,44 @@ window.DECK = {
   {
    "id": 105,
    "title": {
-    "en": "Ibn Rushd, the Commentator",
-    "es": "Ibn Rushd (Averroes), el Comentador",
-    "tr": "İbn Rüşd, Büyük Şârih",
-    "de": "Ibn Ruschd, der Kommentator",
-    "fr": "Ibn Rushd, le Commentateur"
+    "tr": "İbn Rüşd’ün Tehâfütü’t-Tehâfüt’ü",
+    "en": "Ibn Rushd’s Incoherence of the Incoherence",
+    "es": "La incoherencia de la incoherencia de Averroes",
+    "de": "Ibn Ruschds Inkohärenz der Inkohärenz",
+    "fr": "L’Incohérence de l’Incohérence d’Averroès"
    },
    "ch": 5,
    "pics": [
     "p105.webp",
-    "p105.webp",
-    "v3-translate.webp"
+    "v3-cotton.webp"
    ],
    "image": "p105.webp",
    "rows": [
     {
-     "en": "Ibn Rushd became known as “the Commentator” for explaining Aristotle. He also answered al-Ghazali’s criticisms.",
-     "es": "Averroes fue llamado «el Comentador» por sus explicaciones de Aristóteles. También respondió a las críticas de Al-Ghazali.",
-     "tr": "İbn Rüşd, Aristoteles’in eserlerini açıkladığı için “Şârih” diye anıldı. Gazzâlî’nin eleştirilerine de cevap verdi.",
-     "de": "Ibn Ruschd wurde als Erklärer des Aristoteles „der Kommentator“ genannt. Er antwortete auch auf al-Ghazalis Kritik.",
-     "fr": "Ibn Rushd doit son surnom de « Commentateur » à ses lectures d’Aristote. Il répondit aussi aux critiques d’al-Ghazali.",
-     "heading": {
-      "en": "Ibn Rushd, the Commentator",
-      "es": "Ibn Rushd (Averroes), el Comentador",
-      "tr": "İbn Rüşd, Büyük Şârih",
-      "de": "Ibn Ruschd, der Kommentator",
-      "fr": "Ibn Rushd, le Commentateur"
-     }
+     "tr": "İbn Rüşd, Gazzâlî’nin itirazlarını tek tek ele alır. Filozofların ne söylediğini ve hangi delillerin gerçekten kesin olduğunu tartışır.",
+     "en": "Ibn Rushd answers al-Ghazali point by point. He asks what the philosophers actually argued and which proofs are conclusive.",
+     "es": "Averroes responde a Al-Ghazali punto por punto. Examina qué defendían los filósofos y qué pruebas son concluyentes.",
+     "de": "Ibn Ruschd antwortet Punkt für Punkt. Was behaupteten die Philosophen tatsächlich? Welche Beweise sind schlüssig?",
+     "fr": "Averroès répond point par point à Al-Ghazali. Que soutenaient les philosophes ? Quelles preuves sont décisives ?",
+     "source": "https://islamansiklopedisi.org.tr/tehafutu-tehafutil-felasife",
+     "paper": true
     },
     {
-     "en": "Ibn Rushd took up Al-Ghazali’s objections one by one in a book titled The Incoherence of the Incoherence.",
-     "es": "Ibn Rushd examinó una a una las objeciones de Al-Ghazali en un libro titulado La incoherencia de la incoherencia.",
-     "tr": "İbn Rüşd, Tehâfütü’t-Tehâfüt adlı eserinde Gazzâlî’nin filozoflara yönelttiği itirazları tek tek ele alıp bunlara cevap verdi.",
-     "de": "In seinem Buch Die Widerlegung der Widerlegung ging Ibn Ruschd einzeln auf die Einwände Al-Ghazalis ein.",
-     "fr": "Dans L’Incohérence de l’incohérence, Ibn Rushd examina une à une les objections d’Al-Ghazali.",
+     "tr": "İbn Rüşd’e göre bir şeyi anlamak, sebeplerini bilmeyi gerektirir. Pamuk hangi şartlarda yanar? Yanmayı ne engelleyebilir?",
+     "en": "For Ibn Rushd, understanding something means knowing its causes. Under what conditions does cotton burn? What could prevent it?",
+     "es": "Para Averroes, comprender algo exige conocer sus causas. ¿En qué condiciones arde el algodón? ¿Qué podría impedirlo?",
+     "de": "Für Ibn Ruschd setzt Verstehen die Kenntnis der Ursachen voraus. Wann brennt Baumwolle? Was könnte die Verbrennung verhindern?",
+     "fr": "Pour Averroès, comprendre suppose de connaître les causes. Dans quelles conditions le coton brûle-t-il ? Qu’est-ce qui pourrait l’en empêcher ?",
+     "source": "https://islamansiklopedisi.org.tr/tehafutu-tehafutil-felasife",
      "heading": {
-      "en": "Ibn Rushd, the Commentator",
-      "es": "Ibn Rushd, el Comentador",
-      "tr": "İbn Rüşd, Büyük Şârih",
-      "de": "Ibn Ruschd, der Kommentator",
-      "fr": "Ibn Rushd, le Commentateur"
-     }
-    },
-    {
-     "en": "His commentaries helped readers follow Aristotle’s reasoning through layers of interpretation.",
-     "es": "Sus comentarios ayudaron a seguir los argumentos de Aristóteles entre siglos de interpretaciones.",
-     "tr": "Yazdığı şerhler, okurların yüzyıllara yayılan yorumlar arasında Aristoteles’in akıl yürütmesini izlemesini kolaylaştırdı.",
-     "de": "Seine Kommentare halfen den Lesern, in der Fülle der Deutungen den Gedankengang des Aristoteles zu erkennen.",
-     "fr": "Ses commentaires aidaient les lecteurs à retrouver le raisonnement d’Aristote sous les interprétations successives.",
-     "heading": {
-      "en": "Ibn Rushd, the Commentator",
-      "es": "Ibn Rushd, el Comentador",
-      "tr": "İbn Rüşd, Büyük Şârih",
-      "de": "Ibn Ruschd, der Kommentator",
-      "fr": "Ibn Rushd, le Commentateur"
-     }
+      "tr": "Sebebi bilmek",
+      "en": "Knowing the cause",
+      "es": "Conocer la causa",
+      "de": "Die Ursache erkennen",
+      "fr": "Connaître la cause"
+     },
+     "figure": "reason",
+     "step": 1
     }
    ],
    "more": {
@@ -2753,7 +2900,35 @@ window.DECK = {
    }
   },
   {
-   "id": 1156,
+   "id": 1158,
+   "title": {
+    "tr": "Bir hekim neyi bilir?",
+    "en": "What can a doctor know?",
+    "es": "¿Qué puede saber un médico?",
+    "de": "Was kann ein Arzt wissen?",
+    "fr": "Que peut savoir un médecin ?"
+   },
+   "ch": 5,
+   "pics": [
+    "v3-medic.webp"
+   ],
+   "image": "v3-medic.webp",
+   "rows": [
+    {
+     "tr": "Bir hasta ilaç aldıktan sonra iyileşti. İyileşmeyi gördük. İlacın etkisini anlamak için başka neyi bilmemiz gerekir?",
+     "en": "A patient recovered after taking a medicine. We saw the recovery. What else would help us judge the effect of the medicine?",
+     "es": "Un paciente mejoró después de tomar un medicamento. Vimos la mejoría. ¿Qué más necesitamos saber para evaluar el efecto del medicamento?",
+     "de": "Ein Patient erholte sich nach der Einnahme eines Mittels. Was müssen wir noch wissen, um dessen Wirkung zu beurteilen?",
+     "fr": "Un patient va mieux après avoir pris un médicament. Que faut-il encore savoir pour juger de son effet ?",
+     "paper": true
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
+   "id": 1159,
    "title": {
     "tr": "Şifa ve emanet",
     "en": "The duty of care",
@@ -2833,7 +3008,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1158,
+   "id": 1161,
    "title": {
     "tr": "Kahire’de bir vakıf hastanesi",
     "en": "An endowed hospital in Cairo",
@@ -2905,7 +3080,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1160,
+   "id": 1163,
    "title": {
     "en": "Distinguishing smallpox from measles",
     "es": "Distinguir la viruela del sarampión",
@@ -3006,7 +3181,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1162,
+   "id": 1165,
    "title": {
     "tr": "İbnü’n-Nefîs ve kanın yolu",
     "en": "Ibn al-Nafis follows the blood",
@@ -3056,7 +3231,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1163,
+   "id": 1166,
    "title": {
     "tr": "İbnü’l-Baytâr’ın bitki defteri",
     "en": "Ibn al-Baytar’s field notes",
@@ -3106,14 +3281,16 @@ window.DECK = {
   {
    "id": 95,
    "title": {
-    "en": "Al-Zahrawi and the surgical stitch",
-    "es": "Al-Zahrawi y la sutura quirúrgica",
-    "tr": "Zehrâvî ve cerrahi dikiş",
-    "de": "Al-Zahrawi und die chirurgische Naht",
-    "fr": "Al-Zahrawi et la suture chirurgicale"
+    "tr": "Zehrâvî’nin cerrahi aletleri",
+    "en": "Al-Zahrawi’s surgical instruments",
+    "es": "El instrumental quirúrgico de Al-Zahrawi",
+    "de": "Al-Zahrawis chirurgische Instrumente",
+    "fr": "Les instruments chirurgicaux d’Al-Zahrawi"
    },
    "ch": 6,
    "pics": [
+    "p95.webp",
+    "p95.webp",
     "p95.webp",
     "suture.webp"
    ],
@@ -3128,11 +3305,52 @@ window.DECK = {
      "source": "https://islamansiklopedisi.org.tr/zehravi"
     },
     {
+     "tr": "Zehrâvî, diş taşını temizlemek için farklı uçlu kazıyıcılar, diş çekmek için de kerpetenler çizdi. Bir azı dişinin iç yüzüne hangi uç daha kolay ulaşırdı?",
+     "en": "Al-Zahrawi drew scalers with different tips to remove tartar and forceps to extract teeth. Which tip could reach the inside of a molar more easily?",
+     "es": "Al-Zahrawi dibujó raspadores de distintas puntas para quitar el sarro y fórceps para extraer dientes. ¿Qué punta llegaría mejor a la cara interna de una muela?",
+     "de": "Al-Zahrawi zeichnete Schaber mit verschiedenen Spitzen gegen Zahnstein und Zangen zum Ziehen von Zähnen. Welche Spitze erreichte die Innenseite eines Backenzahns leichter?",
+     "fr": "Al-Zahrawi a dessiné des détartreurs à pointes variées et des daviers pour extraire les dents. Quelle pointe atteignait le mieux la face interne d’une molaire ?",
+     "figure": "tools10",
+     "step": 1,
+     "heading": {
+      "tr": "Dişe göre değişen uçlar",
+      "en": "A tip for each surface",
+      "es": "Una punta para cada superficie",
+      "de": "Für jede Fläche eine Spitze",
+      "fr": "Une pointe pour chaque face"
+     },
+     "source": "https://dergipark.org.tr/tr/download/article-file/5638436#page=4"
+    },
+    {
+     "tr": "Zehrâvî, büyük mesane taşlarını kırmak için bir pens, idrar kanalında sıkışan taşı delmek için ince bir delgi tarif etti.",
+     "en": "Al-Zahrawi described forceps to crush large bladder stones and a fine drill to pierce a stone lodged in the urethra.",
+     "es": "Al-Zahrawi describió unas pinzas para triturar cálculos grandes de la vejiga y una fina broca para perforar un cálculo atascado en la uretra.",
+     "de": "Al-Zahrawi beschrieb eine Zange zum Zerbrechen großer Blasensteine und einen feinen Bohrer für einen in der Harnröhre festsitzenden Stein.",
+     "fr": "Al-Zahrawi décrit une pince pour broyer les gros calculs de la vessie et un foret fin pour percer un calcul bloqué dans l’urètre.",
+     "figure": "tools10",
+     "step": 2,
+     "heading": {
+      "tr": "İki taş, iki alet",
+      "en": "Two stones, two tools",
+      "es": "Dos cálculos, dos instrumentos",
+      "de": "Zwei Steine, zwei Werkzeuge",
+      "fr": "Deux calculs, deux instruments"
+     },
+     "source": "https://pubmed.ncbi.nlm.nih.gov/14710270/"
+    },
+    {
      "en": "How would you remove an internal stitch? Al-Zahrawi used a thread the body could absorb. Watch how the curved needle carries the thread in the model.",
      "es": "¿Cómo retirarías una sutura interna? Al-Zahrawi usó un hilo que el cuerpo podía absorber. Observa cómo la aguja curva arrastra el hilo en el modelo.",
      "tr": "İçeride kalan dikişi nasıl alırsınız? Zehrâvî, vücudun zamanla emebildiği iplik kullandı. Modelde eğri iğnenin ipliği nasıl taşıdığına bakın.",
      "de": "Wie ließe sich ein innerer Faden entfernen? Al-Zahrawi nutzte einen Faden, den der Körper abbauen konnte. Wie führt die gebogene Nadel den Faden im Modell?",
-     "fr": "Comment retirer un fil à l’intérieur du corps ? Al-Zahrawi utilisait un fil résorbable. Observez comment l’aiguille courbe entraîne le fil dans le modèle."
+     "fr": "Comment retirer un fil à l’intérieur du corps ? Al-Zahrawi utilisait un fil résorbable. Observez comment l’aiguille courbe entraîne le fil dans le modèle.",
+     "heading": {
+      "tr": "Eğri iğne ve dikiş",
+      "en": "The curved needle and the stitch",
+      "es": "La aguja curva y la sutura",
+      "de": "Gebogene Nadel und Naht",
+      "fr": "L’aiguille courbe et la suture"
+     }
     }
    ],
    "more": {
@@ -3168,7 +3386,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1166,
+   "id": 1169,
    "title": {
     "tr": "Evliya Çelebi’nin dil sürçmesi",
     "en": "Evliya Çelebi’s slip of the tongue",
@@ -3235,7 +3453,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1167,
+   "id": 1170,
    "title": {
     "tr": "Ses ve sofra",
     "en": "Music and the table",
@@ -3436,7 +3654,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1172,
+   "id": 1175,
    "title": {
     "tr": "Ritim ve tarab",
     "en": "Rhythm and ṭarab",
@@ -3586,7 +3804,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1175,
+   "id": 1178,
    "title": {
     "tr": "Hattın ve desenin ölçüsü",
     "en": "The measure of a line",
@@ -3653,7 +3871,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1177,
+   "id": 1180,
    "title": {
     "tr": "Gırnata’da suyun izi",
     "en": "Water in Granada",
@@ -3991,28 +4209,228 @@ window.DECK = {
    }
   },
   {
-   "id": 1182,
+   "id": 1185,
    "title": {
-    "tr": "Bize kalan emanet",
-    "en": "What we carry forward",
-    "es": "Lo que dejamos en otras manos",
-    "de": "Was wir weitergeben",
-    "fr": "Ce que nous transmettons"
+    "tr": "Bilim ve kültürün kelimeleri",
+    "en": "Words of science and culture",
+    "es": "Palabras de ciencia y cultura",
+    "de": "Wörter aus Wissenschaft und Kultur",
+    "fr": "Les mots des sciences et de la culture"
    },
    "ch": 9,
    "pics": [
-    "v6-giving.webp"
+    "v3-libraryday.webp"
    ],
-   "image": "v6-giving.webp",
+   "image": "v3-libraryday.webp",
    "rows": [
     {
-     "tr": "Bir hikâye dilden dile geçti. Bizden sonra hangi söz, hangi iyilik yaşamaya devam edecek?",
-     "en": "A story travelled from one language to another. Which word or kindness will live on through us?",
-     "es": "Un cuento pasó de una lengua a otra. ¿Qué palabra o gesto de bondad seguirá vivo gracias a nosotros?",
-     "de": "Eine Geschichte wanderte von Sprache zu Sprache. Welches Wort, welche gute Tat lebt durch uns weiter?",
-     "fr": "Un récit a voyagé d’une langue à l’autre. Quel mot, quel geste de bonté vivra grâce à nous ?",
+     "tr": "Bir masal dilden dile geçti. Sizin dilinizde hangi kelimeler aynı yolculuğu yaptı?",
+     "en": "A story travelled between languages. Which words in your language made a similar journey?",
+     "es": "Un cuento viajó entre lenguas. ¿Qué palabras de tu idioma hicieron un viaje parecido?",
+     "de": "Eine Geschichte wanderte von Sprache zu Sprache. Welche Wörter Ihrer Sprache sind ebenso gereist?",
+     "fr": "Un conte a voyagé entre les langues. Quels mots de votre langue ont fait un voyage semblable ?",
      "paper": true,
      "gate": true
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
+   "id": 1186,
+   "title": {
+    "tr": "Göğün üç yönü",
+    "en": "Three bearings in the sky",
+    "es": "Tres referencias en el cielo",
+    "de": "Drei Richtungen am Himmel",
+    "fr": "Trois repères dans le ciel"
+   },
+   "ch": 9,
+   "pics": [
+    "night.webp"
+   ],
+   "image": "night.webp",
+   "rows": [
+    {
+     "tr": "Başınızın üstü zenit, tam karşısı nadir. Ufukta bir yıldızın yönünü hangi açıyla anlatırsınız?",
+     "en": "The zenith is overhead and the nadir directly opposite. Which angle gives a star’s direction along the horizon?",
+     "es": "El cenit está sobre tu cabeza y el nadir justo enfrente. ¿Qué ángulo indica la dirección de una estrella en el horizonte?",
+     "de": "Der Zenit liegt über Ihnen, der Nadir gegenüber. Welcher Winkel gibt die Richtung eines Sterns am Horizont an?",
+     "fr": "Le zénith est au-dessus de vous et le nadir à l’opposé. Quel angle indique la direction d’une étoile sur l’horizon ?",
+     "figure": "wordplate",
+     "group": 0,
+     "entries": [
+      [
+       "zenith",
+       "cenit",
+       "سمت الرأس",
+       "samt al-raʾs"
+      ],
+      [
+       "nadir",
+       "nadir",
+       "نظير",
+       "naẓīr"
+      ],
+      [
+       "azimuth",
+       "acimut",
+       "السُّموت",
+       "al-sumūt"
+      ]
+     ],
+     "source": "credits.html#lex0"
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
+   "id": 1187,
+   "title": {
+    "tr": "İmbikten şuruba",
+    "en": "From still to syrup",
+    "es": "Del alambique al jarabe",
+    "de": "Vom Kolben zum Sirup",
+    "fr": "De l’alambic au sirop"
+   },
+   "ch": 9,
+   "pics": [
+    "glass-1.webp"
+   ],
+   "image": "glass-1.webp",
+   "rows": [
+    {
+     "tr": "Gül suyu için imbik, sabun için bitki külü, eczacı için şurup. İspanyolca jarabe ile İngilizce syrup nasıl akraba oldu?",
+     "en": "A still for rosewater, plant ash for soap, syrup at the pharmacy. What connects Spanish jarabe and English syrup?",
+     "es": "Un alambique para el agua de rosas, ceniza para el jabón y jarabe en la farmacia. ¿Qué une jarabe y syrup?",
+     "de": "Destillierkolben für Rosenwasser, Pflanzenasche für Seife, Sirup aus der Apotheke. Was verbindet jarabe und syrup?",
+     "fr": "Un alambic pour l’eau de rose, des cendres pour le savon, un sirop en pharmacie. Quel lien entre jarabe et syrup ?",
+     "figure": "wordplate",
+     "group": 1,
+     "entries": [
+      [
+       "alembic",
+       "alambique",
+       "الإنبيق",
+       "al-inbīq"
+      ],
+      [
+       "alkali",
+       "álcali",
+       "القلي",
+       "al-qily"
+      ],
+      [
+       "syrup",
+       "jarabe",
+       "شراب",
+       "sharāb"
+      ]
+     ],
+     "source": "credits.html#lex1"
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
+   "id": 1188,
+   "title": {
+    "tr": "Bir tüccarın sözlüğü",
+    "en": "A merchant’s vocabulary",
+    "es": "El vocabulario de un mercader",
+    "de": "Wörter eines Kaufmanns",
+    "fr": "Les mots du marchand"
+   },
+   "ch": 9,
+   "pics": [
+    "v3-harbor.webp"
+   ],
+   "image": "v3-harbor.webp",
+   "rows": [
+    {
+     "tr": "Bir tarife, bir terazinin kefesi, bir depo. İngilizcede dergi anlamına gelen magazine ile İspanyolca almacén arasında nasıl bir bağ var?",
+     "en": "A tariff, a balance, a warehouse. How did the English word magazine come to share a root with the Spanish almacén?",
+     "es": "Una tarifa, una balanza y un almacén. ¿Qué relación tiene almacén con la revista inglesa, magazine?",
+     "de": "Ein Tarif, eine Waage, ein Lager. Wie hängen das englische magazine und das spanische almacén zusammen?",
+     "fr": "Un tarif, une balance, un entrepôt. Quel lien unit le mot anglais magazine et le mot espagnol almacén ?",
+     "figure": "wordplate",
+     "group": 2,
+     "entries": [
+      [
+       "tariff",
+       "tarifa",
+       "تعريفة",
+       "taʿrīfa"
+      ],
+      [
+       "carat",
+       "quilate",
+       "قيراط",
+       "qīrāṭ"
+      ],
+      [
+       "magazine",
+       "almacén",
+       "مخزن",
+       "makhzan"
+      ]
+     ],
+     "source": "credits.html#lex2"
+    }
+   ],
+   "more": {
+    "rows": []
+   }
+  },
+  {
+   "id": 1189,
+   "title": {
+    "tr": "Kumaşa dokunan kelimeler",
+    "en": "Words woven into cloth",
+    "es": "Palabras tejidas",
+    "de": "Wörter im Gewebe",
+    "fr": "Des mots dans l’étoffe"
+   },
+   "ch": 9,
+   "pics": [
+    "v3-cotton.webp"
+   ],
+   "image": "v3-cotton.webp",
+   "rows": [
+    {
+     "tr": "Pamuk bir bitkinin, damasko Şam’ın, kırmızı ise bir boyanın izini taşır. Bu üç kelimeden hangisini kendi dilinizde tanıdınız?",
+     "en": "Cotton names a fibre, damask recalls Damascus, and crimson a dye. Which word do you recognise in your own language?",
+     "es": "Algodón nombra una fibra, damasco recuerda a Damasco y carmesí a un tinte. ¿Qué palabra reconoces en tu lengua?",
+     "de": "Cotton steht für eine Faser, Damast erinnert an Damaskus und Karmesin an einen Farbstoff. Welches Wort kennen Sie aus Ihrer Sprache?",
+     "fr": "Le coton évoque une fibre, le damas une ville et le cramoisi une teinture. Quel mot reconnaissez-vous dans votre langue ?",
+     "figure": "wordplate",
+     "group": 3,
+     "entries": [
+      [
+       "cotton",
+       "algodón",
+       "قطن",
+       "quṭn"
+      ],
+      [
+       "damask",
+       "damasco",
+       "دمشق",
+       "Dimashq"
+      ],
+      [
+       "crimson",
+       "carmesí",
+       "قرمزي",
+       "qirmizī"
+      ]
+     ],
+     "source": "credits.html#lex3"
     }
    ],
    "more": {
@@ -4205,7 +4623,7 @@ window.DECK = {
    }
   },
   {
-   "id": 1187,
+   "id": 1194,
    "title": {
     "tr": "Yarın, bir kişinin yanında",
     "en": "Tomorrow, beside one person",
